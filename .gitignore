@@ -30,3 +30,6 @@ uploads/*
 >>>>>>> a350889d6733f71c4c47a9c38140f3906a9dbc12
 
 config.bat
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
